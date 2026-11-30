@@ -37,6 +37,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/zh/) · [Read in English](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/slides/) ([sources](books/a320043-square-values-refutation/slides/)) · [Videos](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/films/) ([sources](books/a320043-square-values-refutation/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/a320043-square-values-refutation/mathesis-materials.json).

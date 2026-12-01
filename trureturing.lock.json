@@ -2,8 +2,8 @@
   "schema": "trureturing-books.lock.v1",
   "repo": "the-omega-institute/trureturing",
   "branch": "dev",
-  "commit": "73ec20a01fc35e0f53bc258c605821728f3c33b6",
-  "pinned_at": "2026-11-15T03:17:42Z",
+  "commit": "3f0c5fe6f71062fc08713ba66b9d56e17512eadb",
+  "pinned_at": "2026-12-01T07:02:49Z",
   "declarations": {
     "D5/S3/ArithSums/SpeziaA320043SquareValuesRefutation.result": {
       "module": "D5/S3/ArithSums/SpeziaA320043SquareValuesRefutation",

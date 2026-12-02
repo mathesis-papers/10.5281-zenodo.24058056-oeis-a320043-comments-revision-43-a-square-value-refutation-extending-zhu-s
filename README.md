@@ -35,15 +35,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/a320043-square-values-refutation/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/zh/) · [Read in English](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/a320043-square-values-refutation/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/a320043-square-values-refutation/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/slides/) ([sources](books/a320043-square-values-refutation/slides/)) · [Videos](https://papers.trureturing.org/a320043-square-values-refutation/a320043-square-values-refutation/films/) ([sources](books/a320043-square-values-refutation/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/a320043-square-values-refutation/slides/) ([sources](books/a320043-square-values-refutation/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/a320043-square-values-refutation/films/) ([sources](books/a320043-square-values-refutation/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/a320043-square-values-refutation/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24058056-oeis-a320043-comments-revision-43-a-square-value-refutation-extending-zhu-s/mathesis-materials.json).
 
 ## Book and formalization
 

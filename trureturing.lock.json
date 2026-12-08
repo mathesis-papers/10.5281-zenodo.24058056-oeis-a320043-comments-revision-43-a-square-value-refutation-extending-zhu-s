@@ -2,14 +2,14 @@
   "schema": "trureturing-books.lock.v1",
   "repo": "the-omega-institute/trureturing",
   "branch": "dev",
-  "commit": "73ec20a01fc35e0f53bc258c605821728f3c33b6",
-  "pinned_at": "2026-11-15T03:17:42Z",
+  "commit": "0df1cb3a6635a0965c8f659a18e9ed68d84e67a8",
+  "pinned_at": "2026-12-08T06:48:31Z",
   "declarations": {
     "D5/S3/ArithSums/SpeziaA320043SquareValuesRefutation.result": {
       "module": "D5/S3/ArithSums/SpeziaA320043SquareValuesRefutation",
       "name": "D5.S3.ArithSums.SpeziaA320043SquareValuesRefutation.result",
       "kind": "theorem",
-      "statement_id": "sha256:5749b42127fd59ca006698f1f25aaed74b3cc9e37ff2d5b522ddb56d4b687748",
+      "statement_id": "sha256:140bb3fe90478fc120bd5237774780196fa84d3541bd430b081aa9a3a9be72e9",
       "line": 122,
       "signature": "theorem result : ¬ claim"
     }
